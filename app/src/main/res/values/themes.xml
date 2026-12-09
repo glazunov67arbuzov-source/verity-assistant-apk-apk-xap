@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.VerityAssistant" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/verity_accent</item>
+        <item name="android:statusBarColor">@color/verity_bg</item>
+        <item name="android:navigationBarColor">@color/verity_bg</item>
+    </style>
+</resources>
