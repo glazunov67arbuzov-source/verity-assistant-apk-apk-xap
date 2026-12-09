@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Верити Ассистент</string>
+    <string name="accessibility_desc">Позволяет Верити видеть экран, нажимать кнопки, рисовать и вводить текст по вашей команде.</string>
+</resources>
