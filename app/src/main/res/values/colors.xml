@@ -1,0 +1,6 @@
+<resources>
+    <color name="verity_bg">#12141A</color>
+    <color name="verity_surface">#1E222D</color>
+    <color name="verity_accent">#FFD60A</color>
+    <color name="verity_text">#F5F7FA</color>
+</resources>
